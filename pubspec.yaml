@@ -1,0 +1,22 @@
+name: flutter_rag
+description: A pure Dart Retrieval-Augmented Generation (RAG) engine for Flutter apps. Supports document ingestion, vector search, and LLM integration for building AI knowledge chatbots.
+version: 0.1.0
+
+homepage: https://github.com/hamidhosen42/flutter_rag
+repository: https://github.com/hamidhosen42/flutter_rag
+issue_tracker: https://github.com/hamidhosen42/flutter_rag/issues
+
+environment:
+  sdk: "^3.10.0"
+
+dependencies:
+  http: ^1.2.0
+  collection: ^1.18.0
+  csv: ^7.2.0
+  excel: ^4.0.6
+  syncfusion_flutter_pdf: ^32.2.8
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
+  build_runner: ^2.4.0
